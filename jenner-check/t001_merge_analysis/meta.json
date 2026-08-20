@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_merge_analysis",
+  "source_file": "Create dataset.sas",
+  "source_blob_sha": "05644070a6356bda6586ab16b24321772eff8e06",
+  "source_commit": "387816a29d672a67a1dacf54515a0335f97912fe",
+  "notes": "Byte-identical to the repo's script: builds patients + treatment from inline datalines, PROC SQL inner join, subsets to age>40 AND drug='Aspirin', then PROC PRINT. No rows satisfy that filter against the author's own sample data (correctly 0 obs) -- this is the script's real, faithful behavior, not a data change on our part."
+}

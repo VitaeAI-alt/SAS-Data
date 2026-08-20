@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_regression",
+  "source_file": "Regression.sas",
+  "source_blob_sha": "4f63e8dd8a9c9741cf95a64c2386e7e35afb07a7",
+  "source_commit": "387816a29d672a67a1dacf54515a0335f97912fe",
+  "notes": "Byte-identical to the repo's script: builds research_data from inline datalines, runs PROC REG (y on x) with OUTPUT statement for predicted values and residuals, then PROC PRINT. Full ANOVA table, parameter estimates and per-observation predictions/residuals reproduced."
+}

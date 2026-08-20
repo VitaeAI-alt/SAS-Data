@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T13:12:24Z",
+  "_captured_run_id": "r_ba1a00f4c56046ce92b30f12f5845fd5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote patients (4 rows, 3 columns).",
+    "NOTE: Wrote treatment (4 rows, 3 columns).",
+    "NOTE: Table merged_data created.",
+    "NOTE: Wrote analysis_set (0 rows, 5 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
