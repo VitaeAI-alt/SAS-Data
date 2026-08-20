@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T13:12:24Z",
+  "_captured_run_id": "r_c05f9be81d444868a267fe7edbf9d1ac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote research_data (4 rows, 3 columns).",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: Output dataset reg_results written.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
